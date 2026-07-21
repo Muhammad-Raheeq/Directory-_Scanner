@@ -1,0 +1,101 @@
+Directory Scanner Report
+============================================================
+
+Folder Name : .venv
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+File Name   : directory_report.txt
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 119 bytes
+Extension   : .txt
+Modified On : 21-07-2026 18:12:37
+--------------------------------------------------
+File Name   : F2024Ai020 Muhammad Raheeq  OEL LAB.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 47890 bytes
+Extension   : .docx
+Modified On : 18-05-2026 21:39:28
+--------------------------------------------------
+File Name   : F2024AI020 Muhammad Raheeq ASSIGNMENT 3.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 202311 bytes
+Extension   : .docx
+Modified On : 16-05-2026 12:53:28
+--------------------------------------------------
+File Name   : Muhammad Raheeq F2024AI020 Assignment 4 Coal.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 60524 bytes
+Extension   : .docx
+Modified On : 24-05-2026 22:22:54
+--------------------------------------------------
+File Name   : Muhammad Raheeq f2024ai020 COAL lab 9.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 122847 bytes
+Extension   : .docx
+Modified On : 03-05-2026 21:25:19
+--------------------------------------------------
+File Name   : Muhammad Raheeq F2024ai020 Lab 12.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 45555 bytes
+Extension   : .docx
+Modified On : 24-05-2026 22:10:14
+--------------------------------------------------
+File Name   : New Microsoft Word Document.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 14923 bytes
+Extension   : .docx
+Modified On : 17-05-2026 22:29:06
+--------------------------------------------------
+File Name   : PFAI F2024AI020 LAB 10.docx
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 282521 bytes
+Extension   : .docx
+Modified On : 16-05-2026 12:54:29
+--------------------------------------------------
+File Name   : scanner.py
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)
+Size        : 2664 bytes
+Extension   : .py
+Modified On : 21-07-2026 18:10:35
+--------------------------------------------------
+Folder Name : Include
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+Folder Name : Lib
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+Folder Name : Scripts
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+File Name   : .gitignore
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv
+Size        : 71 bytes
+Extension   : No Extension
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+File Name   : pyvenv.cfg
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv
+Size        : 235 bytes
+Extension   : .cfg
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+Folder Name : site-packages
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv\Lib
+Modified On : 21-07-2026 18:01:04
+--------------------------------------------------
+File Name   : python.exe
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv\Scripts
+Size        : 253256 bytes
+Extension   : .exe
+Modified On : 22-10-2025 00:15:30
+--------------------------------------------------
+File Name   : pythonw.exe
+Location    : C:\Users\HP\OneDrive\Desktop\New folder (4)\.venv\Scripts
+Size        : 248648 bytes
+Extension   : .exe
+Modified On : 22-10-2025 00:15:33
+--------------------------------------------------
